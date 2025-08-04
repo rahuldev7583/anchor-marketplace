@@ -15,7 +15,4 @@ declare_id!("Fgjbkau3yQ86jcyAzYLhADBQkurdCPy4nadkgSXSTx4X");
 pub mod anchor_marketplace {
     use super::*;
 
-    pub fn initialize(ctx: Context<Initialize>) -> Result<()> {
-        initialize::handler(ctx)
-    }
 }
